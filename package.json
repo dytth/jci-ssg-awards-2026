@@ -1,0 +1,11 @@
+{
+  "name": "jci-ssg-2026-award",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "build:worker": "node scripts/build-worker.mjs",
+    "test": "node scripts/build-worker.mjs && node --test tests/app.test.mjs tests/worker.test.mjs"
+  }
+}

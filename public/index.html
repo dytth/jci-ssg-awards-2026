@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JCI South Saigon Awards 2026 | Cổng Bình Chọn Chính Thức</title>
+  <meta name="description" content="Trang bình chọn chính thức JCI South Saigon Awards 2026 - One Member, One Impact.">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand" id="brandHome" aria-label="JCI South Saigon Awards 2026">
+        <img class="brand-logo brand-logo-yba" src="/assets/branding/logo-yba.png" alt="YBA TP.HCM">
+        <img class="brand-logo" src="/assets/branding/jci-vietnam-white.png" alt="JCI Vietnam">
+        <img class="brand-logo" src="/assets/branding/jci-south-saigon-white.png" alt="JCI South Saigon">
+        <img class="brand-logo brand-logo-17" src="/assets/branding/logo-17.png" alt="17th Anniversary">
+      </a>
+      <nav class="nav-pills" aria-label="Điều hướng chính">
+        <button type="button" class="nav-pill active" data-view="voting" id="navVoting">Bình chọn</button>
+        <button type="button" class="nav-pill" data-view="admin" id="navAdmin">Quản trị Admin</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="awardsHero">
+    <div class="hero-scene hero-scene-left" aria-hidden="true"></div>
+    <div class="hero-scene hero-scene-right" aria-hidden="true"></div>
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="hero-eyebrow">ONE MEMBER • ONE IMPACT</span>
+        <h1>
+          <span class="chapter-name">JCI SOUTH SAIGON</span>
+          <span class="award-name">AWARDS <span class="award-year">2026</span></span>
+        </h1>
+        <p class="hero-slogan">Recognize Contributions · Celebrate Impact</p>
+        <div class="hero-rule" aria-hidden="true"><span></span></div>
+        <div id="countdownBanner" class="countdown-banner hero-countdown">
+          <div class="countdown-copy">
+            <span class="countdown-kicker" id="cdStatusTitle">THỜI GIAN BÌNH CHỌN CÒN LẠI</span>
+            <strong class="countdown-sub" id="cdStatusSub">Bình chọn đến hết ngày 25.12.2026</strong>
+          </div>
+          <div class="countdown-boxes" aria-label="Đếm ngược thời gian bình chọn">
+            <div class="cd-box"><strong id="cdDays">00</strong><span>NGÀY</span></div>
+            <div class="cd-box"><strong id="cdHours">00</strong><span>GIỜ</span></div>
+            <div class="cd-box"><strong id="cdMinutes">00</strong><span>PHÚT</span></div>
+            <div class="cd-box"><strong id="cdSeconds">00</strong><span>GIÂY</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW: VOTING & LANDING ==================== -->
+  <section id="viewVoting" class="view-section">
+    <div class="auth-band">
+      <div class="container-narrow">
+        <!-- Voting Closed Archive Box (OTP & email auth removed) -->
+        <div id="authSection" class="auth-minimal-card">
+          <div class="auth-minimal-head">
+            <span class="section-tag">TRẠNG THÁI BÌNH CHỌN</span>
+            <h2>Cổng bình chọn đã kết thúc</h2>
+          </div>
+          <p class="auth-closed-note">
+            Thời gian bình chọn JCI South Saigon Awards 2026 đã khép lại. Danh sách dự án, ứng viên và lộ trình xét giải vẫn được lưu giữ tại đây để hội viên theo dõi.
+          </p>
+        </div>
+
+        <!-- Voting Rules Card -->
+        <div class="rules-card">
+          <h3>Quy định bình chọn</h3>
+          <ol class="rules-list">
+            <li>
+              <span class="rule-num">1</span>
+              <span>Voting chỉ dành cho <strong id="rulesMemberCount">39</strong> hội viên chính thức JCI South Saigon 2026.</span>
+            </li>
+            <li>
+              <span class="rule-num">2</span>
+              <span>Mỗi giải chỉ được bình chọn 1 lựa chọn phù hợp nhất.</span>
+            </li>
+            <li>
+              <span class="rule-num">3</span>
+              <span>Phiếu sau khi gửi không thể chỉnh sửa. Hệ thống có bước xem lại toàn bộ lựa chọn trước khi gửi.</span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Logged-in Member Bar -->
+        <div id="memberHeaderBar" class="member-bar hidden">
+          <div class="member-bar-left">
+            <div class="member-avatar" id="memberAvatarInitials">SS</div>
+            <div>
+              <div class="member-bar-label">Hội viên đang bình chọn</div>
+              <strong id="loggedMemberName" class="member-bar-name"></strong>
+            </div>
+          </div>
+          <div class="member-bar-right">
+            <span id="memberVoteBadge" class="status-chip">Đang bình chọn</span>
+            <button type="button" id="logoutBtn" class="btn btn-outline-sm">Đăng xuất</button>
+          </div>
+        </div>
+
+        <!-- Read-only Completed Receipt -->
+        <div id="receiptSection" class="receipt-wrap hidden">
+          <div class="receipt-hero">
+            <div class="receipt-check" aria-hidden="true">✓</div>
+            <div>
+              <span class="section-tag">ĐÃ HOÀN TẤT BÌNH CHỌN</span>
+              <h2>Phiếu bình chọn của bạn đã được ghi nhận</h2>
+              <p id="receiptTimestamp" class="receipt-meta"></p>
+            </div>
+          </div>
+          <p class="receipt-lock-note">
+            Mỗi hội viên chỉ được bình chọn 1 lần duy nhất. Dưới đây là 5 lựa chọn bạn đã gửi (không thể chỉnh sửa).
+          </p>
+          <div id="receiptGrid" class="receipt-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 05 Award Categories Overview Section -->
+    <section class="emerald-info-band" id="awardsSummarySection">
+      <div class="emerald-inner">
+        <h2 class="emerald-title">05 hạng mục giải thưởng</h2>
+        <div class="award-cards-grid">
+          <article class="award-info-card">
+            <h3>Best Member</h3>
+            <p>Vinh danh hội viên có đóng góp nổi bật, thể hiện năng lực lãnh đạo, tinh thần trách nhiệm và sự cam kết, tạo ra những giá trị tích cực cho sự phát triển của Chi hội.</p>
+            <div class="award-card-foot">
+              <a href="#cat-member" class="award-jump-link">Xem hạng mục Voting →</a>
+            </div>
+          </article>
+
+          <article class="award-info-card">
+            <h3>Best New Member</h3>
+            <p>Vinh danh hội viên có thời gian hoạt động dưới 2 năm, thể hiện tinh thần chủ động, khả năng phát triển bản thân và những đóng góp nổi bật cho Chi hội.</p>
+            <div class="award-card-foot">
+              <a href="#cat-new" class="award-jump-link">Xem hạng mục Voting →</a>
+            </div>
+          </article>
+
+          <article class="award-info-card">
+            <h3>Best Project</h3>
+            <p>Vinh danh dự án có chất lượng triển khai xuất sắc, thể hiện tính sáng tạo, hiệu quả quản lý, khả năng huy động nguồn lực và tạo ra những tác động bền vững.</p>
+            <div class="award-card-foot">
+              <a href="#cat-project" class="award-jump-link">Xem hạng mục Voting →</a>
+            </div>
+          </article>
+
+          <article class="award-info-card">
+            <h3>Best Junior Member</h3>
+            <p>Vinh danh Junior Member có tinh thần học hỏi, tích cực tham gia hoạt động, thể hiện trách nhiệm, sự tiến bộ và tiềm năng phát triển năng lực lãnh đạo.</p>
+            <div class="award-card-foot">
+              <a href="#cat-junior" class="award-jump-link">Xem hạng mục Voting →</a>
+            </div>
+          </article>
+
+          <article class="award-info-card">
+            <h3>Best Volunteer</h3>
+            <p>Vinh danh tình nguyện viên có tinh thần cống hiến, trách nhiệm và sự tận tâm, đóng góp tích cực vào thành công của các chương trình, sự kiện và dự án.</p>
+            <div class="award-card-foot">
+              <a href="#cat-volunteer" class="award-jump-link">Xem hạng mục Voting →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Progress Bar (Authenticated active voter only) -->
+    <div id="votingStickyWrap" class="sticky-dock-wrap hidden">
+      <div class="sticky-progress">
+        <div class="sticky-top">
+          <div class="sticky-status-group">
+            <strong id="progressCounter">0 / 5 hạng mục</strong>
+            <span id="draftSaveIndicator" class="save-pill">Tự động lưu</span>
+          </div>
+          <button type="button" id="openConfirmBtn" class="btn btn-primary" disabled>
+            Hoàn tất &amp; Gửi phiếu
+          </button>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div id="categoryQuickNav" class="quick-nav"></div>
+      </div>
+    </div>
+
+    <!-- Seamless Editorial Flow Showcase & Candidate Voting -->
+    <div id="ballotWorkspace" class="editorial-flow">
+      <div id="categoriesContainer"></div>
+    </div>
+
+    <!-- Road to Excellence Timeline Section -->
+    <section class="emerald-info-band timeline-band" id="roadmapSection">
+      <div class="emerald-inner">
+        <span class="roadmap-kicker">THE ROAD TO EXCELLENCE</span>
+        <h2 class="emerald-title">Lộ trình xét giải</h2>
+        <p class="roadmap-subtitle">Các mốc trong quy trình xét giải và vinh danh.</p>
+
+        <div class="roadmap-list">
+          <div class="roadmap-row">
+            <div class="roadmap-node">01</div>
+            <div class="roadmap-date">
+              <small>VÒNG 01</small>
+              <strong>Trước 01.11.2026</strong>
+            </div>
+            <div class="roadmap-card">
+              <span>JCI SOUTH SAIGON AWARDS</span>
+              <p>Gửi đăng ký nguyện vọng / đề cử cho BTK.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-row">
+            <div class="roadmap-node">02</div>
+            <div class="roadmap-date">
+              <small>VÒNG 02</small>
+              <strong>Trước 08.12.2026</strong>
+            </div>
+            <div class="roadmap-card">
+              <span>JCI SOUTH SAIGON AWARDS</span>
+              <p>Hoàn thiện và nộp hồ sơ.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-row is-active" id="roadmapStep3">
+            <div class="roadmap-node">03</div>
+            <div class="roadmap-date">
+              <small>VÒNG 03</small>
+              <strong id="roadmapVotingDate">17–25.12.2026</strong>
+              <span class="roadmap-live-pill" id="roadmapActiveBadge">ĐANG DIỄN RA</span>
+            </div>
+            <div class="roadmap-card">
+              <span>JCI SOUTH SAIGON AWARDS</span>
+              <p>Công bố hồ sơ và bình chọn kín.</p>
+              <a href="#categoriesContainer" class="award-jump-link" id="roadmapVoteLink">Xem danh sách đề cử →</a>
+            </div>
+          </div>
+
+          <div class="roadmap-row is-national">
+            <div class="roadmap-node">04</div>
+            <div class="roadmap-date">
+              <small>CẤP QUỐC GIA</small>
+              <strong id="roadmapNationalDate">26–28.12.2026</strong>
+            </div>
+            <div class="roadmap-card">
+              <span>JCI VIETNAM AWARDS</span>
+              <p>Hoàn thiện hồ sơ trên JCI.CC theo phương án đề cử bảo mật do BTK xác nhận; không công bố Top 1 trước IC.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-row is-national">
+            <div class="roadmap-node">05</div>
+            <div class="roadmap-date">
+              <small>CHỜ KẾT QUẢ QUỐC GIA</small>
+              <strong>29.12.2026 – 15.01.2027</strong>
+            </div>
+            <div class="roadmap-card">
+              <span>JCI VIETNAM AWARDS</span>
+              <p>Hội đồng Thi đua – Khen thưởng JCI Vietnam chấm điểm, xét duyệt và tổng hợp kết quả. Giai đoạn chờ kết quả trước lễ vinh danh cấp Quốc gia.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-row">
+            <div class="roadmap-node">06</div>
+            <div class="roadmap-date">
+              <small>VINH DANH</small>
+              <strong>09.01.2027</strong>
+            </div>
+            <div class="roadmap-card">
+              <span>JCI SOUTH SAIGON AWARDS</span>
+              <p>Inauguration Ceremony 2027 – Công bố Top 1 (Award Winner) và vinh danh trực tiếp trên sân khấu.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-row is-national">
+            <div class="roadmap-node">07</div>
+            <div class="roadmap-date">
+              <small>VINH DANH CẤP QUỐC GIA</small>
+              <strong>16.01.2027</strong>
+            </div>
+            <div class="roadmap-card">
+              <span>JCI VIETNAM AWARDS</span>
+              <p>JCI Vietnam Awards Ceremony 2027: Công bố kết quả và vinh danh các cá nhân, dự án và chi hội xuất sắc cấp Quốc gia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ==================== VIEW: ADMIN DASHBOARD ==================== -->
+  <section id="viewAdmin" class="view-section hidden">
+    <div class="admin-container">
+      <div id="adminLoginCard" class="admin-login-card">
+        <span class="section-tag">BAN THƯ KÝ &amp; BAN TỔ CHỨC</span>
+        <h2>Đăng nhập Quản trị Admin</h2>
+        <p>Xem tổng hợp kết quả bình chọn, quản lý link hồ sơ và trạng thái tham gia của hội viên.</p>
+        <form id="adminLoginForm" class="admin-login-form">
+          <label class="field-label" for="adminPasswordInput">Mật khẩu quản trị</label>
+          <input id="adminPasswordInput" type="password" placeholder="Nhập mật khẩu Admin (.env)" required>
+          <button type="submit" class="btn btn-primary btn-full">Mở bảng quản trị</button>
+        </form>
+        <div id="adminLoginError" class="alert err hidden"></div>
+      </div>
+
+      <div id="adminDashboard" class="hidden">
+        <div class="admin-header-bar">
+          <div>
+            <span class="section-tag">QUẢN TRỊ TRỰC TIẾP</span>
+            <h2>Tổng hợp Kết quả &amp; Tiến độ Hội viên</h2>
+            <p>Hệ thống bảo mật ẩn danh tuyệt đối: chỉ hiển thị người đã/chưa vote, không hiển thị lựa chọn của từng cá nhân.</p>
+          </div>
+          <div class="admin-header-actions">
+            <button type="button" id="adminResetBtn" class="btn btn-danger-outline">Xóa sạch dữ liệu</button>
+            <button type="button" id="adminRefreshBtn" class="btn btn-outline">Làm mới</button>
+            <button type="button" id="adminLogoutBtn" class="btn btn-ghost">Đăng xuất Admin</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span>Tổng hội viên</span>
+            <strong id="kpiTotal" data-count-target="39">39</strong>
+          </div>
+          <div class="kpi-card kpi-success">
+            <span>Đã vote thành công</span>
+            <strong id="kpiVoted" data-count-target="0">0</strong>
+          </div>
+          <div class="kpi-card kpi-pending">
+            <span>Chưa vote</span>
+            <strong id="kpiPending" data-count-target="39">39</strong>
+          </div>
+          <div class="kpi-card kpi-gold">
+            <span>Tỷ lệ tham gia</span>
+            <strong id="kpiRate" data-count-target="0%">0%</strong>
+          </div>
+        </div>
+
+        <div class="admin-block">
+          <div class="block-head">
+            <div>
+              <h3>Kết quả bình chọn theo 5 hạng mục</h3>
+              <p>Cập nhật trực tiếp theo từng phiếu hợp lệ.</p>
+            </div>
+            <button type="button" id="exportResultsCsv" class="btn btn-outline">Tải CSV Kết quả</button>
+          </div>
+          <div id="adminResultsGrid" class="admin-results-grid"></div>
+        </div>
+
+        <div class="admin-block">
+          <div class="block-head">
+            <div>
+              <h3>Quản lý hồ sơ ứng viên</h3>
+              <p>Chọn lưu đường link hồ sơ hoặc nhập trực tiếp đoạn giới thiệu cho từng ứng viên.</p>
+            </div>
+          </div>
+          <div id="adminProfileMsg" class="alert hidden" role="status"></div>
+          <form id="adminAddCandidateForm" class="admin-inline-form">
+            <select id="adminCandidateCategory" required aria-label="Hạng mục ứng viên"></select>
+            <input id="adminCandidateName" type="text" maxlength="120" placeholder="Tên ứng viên mới" required>
+            <input id="adminCandidateInitials" type="text" maxlength="8" placeholder="Tên viết tắt">
+            <button type="submit" class="btn btn-primary">Thêm ứng viên</button>
+          </form>
+          <div id="adminProfilesGrid" class="admin-profiles-grid"></div>
+        </div>
+
+        <div class="admin-block">
+          <div class="block-head">
+            <div>
+              <h3>Danh sách hội viên Đã vote &amp; Chưa vote</h3>
+              <p>Chỉ hiển thị trạng thái hoàn tất bình chọn.</p>
+            </div>
+            <button type="button" id="exportMembersCsv" class="btn btn-outline">Tải CSV Hội viên</button>
+          </div>
+
+          <div class="member-filters">
+            <div class="filter-tabs" role="tablist">
+              <button type="button" class="filter-tab active" data-filter="all">Tất cả (<span id="countAll">39</span>)</button>
+              <button type="button" class="filter-tab" data-filter="voted">Đã vote thành công (<span id="countVoted">0</span>)</button>
+              <button type="button" class="filter-tab" data-filter="pending">Chưa vote (<span id="countPending">39</span>)</button>
+            </div>
+            <input id="adminMemberSearch" type="search" placeholder="Tìm theo tên hội viên..." autocomplete="off">
+          </div>
+
+          <form id="adminAddMemberForm" class="admin-inline-form admin-member-form">
+            <input id="adminNewMemberName" type="text" maxlength="120" placeholder="Họ tên hội viên mới" required>
+            <button type="submit" class="btn btn-primary">Thêm hội viên</button>
+          </form>
+          <div id="adminMemberMsg" class="alert hidden" role="status"></div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>STT</th>
+                  <th>Họ tên hội viên</th>
+                  <th>Trạng thái</th>
+                  <th>Thời gian hoàn tất</th>
+                  <th>Quản lý</th>
+                </tr>
+              </thead>
+              <tbody id="adminMemberRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span>© 2026 JCI South Saigon · Awards Voting System</span>
+    <span>JCI South Saigon</span>
+  </footer>
+
+  <!-- Lightbox Dialog -->
+  <dialog id="imageModal" class="lightbox-dialog">
+    <img id="lightboxImg" alt="">
+  </dialog>
+
+  <dialog id="profileModal" class="profile-dialog">
+    <button type="button" class="dialog-close" id="profileModalClose" aria-label="Đóng">×</button>
+    <span class="section-tag" id="profileModalTag">HỒ SƠ ỨNG VIÊN</span>
+    <h3 id="profileModalTitle"></h3>
+    <div id="profileModalGallery" class="profile-gallery hidden"></div>
+    <div id="profileModalText" class="profile-dialog-text"></div>
+    <div id="profileModalLinkWrap" class="profile-dialog-link hidden">
+      <p>Hồ sơ đầy đủ được lưu tại một trang bên ngoài. Bạn có muốn mở đường link này trong tab mới không?</p>
+      <a id="profileModalLink" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Tiếp tục xem hồ sơ →</a>
+    </div>
+  </dialog>
+
+  <!-- Final Submit Confirmation Modal -->
+  <dialog id="confirmModal" class="confirm-dialog">
+    <div class="confirm-head">
+      <h3>Xác nhận gửi phiếu bình chọn?</h3>
+      <p>Sau khi xác nhận, bạn sẽ <strong>không thể thay đổi</strong> các lựa chọn bên dưới.</p>
+    </div>
+    <div id="confirmSummaryList" class="confirm-summary"></div>
+    <div id="confirmError" class="alert err hidden"></div>
+    <div class="confirm-actions">
+      <button type="button" id="confirmCancelBtn" class="btn btn-outline">Kiểm tra lại</button>
+      <button type="button" id="confirmSubmitBtn" class="btn btn-primary">Xác nhận gửi phiếu</button>
+    </div>
+  </dialog>
+
+  <!-- Admin Database Reset: two explicit confirmation steps -->
+  <dialog id="resetDatabaseModal" class="confirm-dialog reset-dialog">
+    <div class="confirm-head">
+      <span class="danger-kicker">THAO TÁC NGUY HIỂM</span>
+      <h3 id="resetDialogTitle">Xóa sạch toàn bộ dữ liệu bình chọn?</h3>
+      <p id="resetDialogText">Phiếu, kết quả, bản nháp và các phiên đăng nhập sẽ bị xóa.</p>
+    </div>
+    <div id="resetDatabaseError" class="alert err hidden"></div>
+    <div class="confirm-actions">
+      <button type="button" id="resetDatabaseCancelBtn" class="btn btn-outline">Hủy</button>
+      <button type="button" id="resetDatabaseConfirmBtn" class="btn btn-danger">Tiếp tục xác nhận</button>
+    </div>
+  </dialog>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

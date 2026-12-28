@@ -1,0 +1,186 @@
+[
+  {
+    "id": "super-summer",
+    "name": "Super Summer 2026",
+    "category": "Phát triển trẻ em",
+    "desc": "Triển khai từ năm 2023, tạo mùa hè giàu trải nghiệm qua kỹ năng sống, sáng tạo, sức khỏe tinh thần và giao lưu văn hóa.",
+    "metrics": [
+      [
+        "350",
+        "trẻ em tham gia Italian Day"
+      ],
+      [
+        "67",
+        "bức tranh ICDC; 1 giải Nhì"
+      ],
+      [
+        "40+",
+        "trẻ em Future Builders tham gia Family Day"
+      ],
+      [
+        "300",
+        "trẻ em tham gia Trung thu Cần Thơ"
+      ]
+    ]
+  },
+  {
+    "id": "apcc",
+    "name": "Asia Pacific Children’s Convention (APCC) 2026",
+    "category": "Giao lưu quốc tế",
+    "desc": "Chương trình giao lưu thiếu nhi thường niên tại Fukuoka, Nhật Bản, giúp các Đại sứ Nhí Việt Nam xây dựng sự tự tin và giới thiệu văn hóa Việt Nam.",
+    "metrics": [
+      [
+        "6",
+        "Đại sứ Nhí Việt Nam"
+      ],
+      [
+        "59",
+        "quốc gia và vùng lãnh thổ giao lưu"
+      ]
+    ]
+  },
+  {
+    "id": "global-exchange",
+    "name": "Vietnam – Japan Global Exchange Program 2026",
+    "category": "Giao lưu quốc tế",
+    "desc": "Chương trình giữa JCI South Saigon và JCI Fukuoka, kết nối thế hệ trẻ qua học tập, giao lưu văn hóa và tham quan doanh nghiệp.",
+    "metrics": [
+      [
+        "5",
+        "sinh viên Nhật Bản chiến thắng cuộc thi"
+      ],
+      [
+        "15",
+        "thành viên JCI Fukuoka tham gia"
+      ]
+    ]
+  },
+  {
+    "id": "tet-am",
+    "name": "Tết Ấm Vùng Cao 2026",
+    "category": "Tác động cộng đồng",
+    "desc": "Mang những phần quà thiết thực đến trẻ em và các điểm trường vùng cao trong hai đợt trao quà.",
+    "metrics": [
+      [
+        "136.821.000 đ",
+        "tổng tiền gây quỹ"
+      ],
+      [
+        "1.017",
+        "phần quà"
+      ],
+      [
+        "312",
+        "quạt sưởi"
+      ]
+    ]
+  },
+  {
+    "id": "toyp",
+    "name": "TOYP Viet Youth 2025",
+    "category": "Phát triển thanh niên",
+    "desc": "Tạo không gian để sinh viên kết nối, khám phá bản thân, phát triển tư duy hội nhập và trách nhiệm cộng đồng gắn với các SDGs.",
+    "metrics": [
+      [
+        "20",
+        "sinh viên TP.HCM tham dự"
+      ],
+      [
+        "10",
+        "sinh viên tiêu biểu được chọn"
+      ]
+    ]
+  },
+  {
+    "id": "future-builders",
+    "name": "Future Builders",
+    "category": "Giáo dục & cộng đồng",
+    "desc": "Từ cuối năm 2021, hỗ trợ trẻ em có hoàn cảnh khó khăn và chịu ảnh hưởng COVID-19 bằng học phí, nhu yếu phẩm và cơ hội học tập dài hạn.",
+    "metrics": [
+      [
+        "3.680.456.552 đ",
+        "tổng quỹ đóng góp tích lũy"
+      ],
+      [
+        "133",
+        "trẻ em được hỗ trợ"
+      ],
+      [
+        "5",
+        "tỉnh thành"
+      ],
+      [
+        "150+",
+        "mạnh thường quân"
+      ]
+    ]
+  },
+  {
+    "id": "heart-to-heart",
+    "name": "Heart to Heart 2026 – 10 Years of Impact",
+    "category": "Tác động cộng đồng",
+    "desc": "Khởi xướng năm 2016, mang xe lăn, nhu yếu phẩm và hỗ trợ chăm sóc sức khỏe đến người khuyết tật và người cao tuổi khó khăn.",
+    "metrics": [
+      [
+        "852",
+        "xe lăn đã trao sau 9 năm"
+      ],
+      [
+        "2 tỷ đ",
+        "tổng kinh phí dự án"
+      ],
+      [
+        "500+",
+        "người cao tuổi được khám, tư vấn tim mạch"
+      ],
+      [
+        "1.000",
+        "xe lăn – mục tiêu lũy kế 10 năm"
+      ]
+    ]
+  },
+  {
+    "id": "cultural-bridge",
+    "name": "Cultural Bridge",
+    "category": "Giao lưu quốc tế",
+    "desc": "Chương trình giao lưu văn hóa và trại trải nghiệm quốc tế giúp kết nối thanh thiếu niên, phát triển hiểu biết liên văn hóa và trách nhiệm xã hội.",
+    "metrics": [
+      [
+        "20",
+        "hoạt động trong 3 năm"
+      ],
+      [
+        "1 tỷ đ",
+        "tổng kinh phí dự án"
+      ],
+      [
+        "10+",
+        "tổ chức phối hợp"
+      ],
+      [
+        "30+",
+        "trẻ em – quy mô Winter Camp 2026 theo tài liệu"
+      ]
+    ]
+  },
+  {
+    "id": "lwal",
+    "name": "Living With All Life (LWAL)",
+    "category": "Môi trường & động vật",
+    "desc": "Thúc đẩy lối sống xanh, nhân đạo và có trách nhiệm với động vật thông qua nghiên cứu, giáo dục và trải nghiệm thực tế.",
+    "metrics": [
+      [
+        "21 ngày",
+        "thử thách tiêu dùng xanh"
+      ],
+      [
+        "Adopt, Don’t Shop",
+        "ngày hội nhận nuôi thay vì mua bán"
+      ],
+      [
+        "Wild Exploration",
+        "chuyến đi trải nghiệm rừng"
+      ]
+    ]
+  }
+]

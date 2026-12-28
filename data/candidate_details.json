@@ -1,0 +1,22 @@
+{
+  "vkl": { "role": "Ứng viên Best Member", "bio": "", "metrics": [] },
+  "thuong": { "role": "Ứng viên Best Member", "bio": "", "metrics": [] },
+  "an": { "role": "Ứng viên Best Member", "bio": "", "metrics": [] },
+  "nghi": { "role": "Ứng viên Best Member", "bio": "", "metrics": [] },
+  "han": { "role": "Ứng viên Best Member", "bio": "", "metrics": [] },
+  "nhi": { "role": "Ứng viên Best New Member", "bio": "", "metrics": [] },
+  "uyen": { "role": "Ứng viên Best New Member", "bio": "", "metrics": [] },
+  "trang": { "role": "Ứng viên Best New Member", "bio": "", "metrics": [] },
+  "linh": { "role": "Ứng viên Best New Member", "bio": "", "metrics": [] },
+  "nhan": { "role": "Ứng viên Best New Member", "bio": "", "metrics": [] },
+  "trung": { "role": "Ứng viên Best Volunteer", "bio": "", "metrics": [] },
+  "vinh": { "role": "Ứng viên Best Volunteer", "bio": "", "metrics": [] },
+  "duong": { "role": "Ứng viên Best Volunteer", "bio": "", "metrics": [] },
+  "nguyen": { "role": "Ứng viên Best Volunteer", "bio": "", "metrics": [] },
+  "hieu": { "role": "Ứng viên Best Volunteer", "bio": "", "metrics": [] },
+  "ngoc": { "role": "Ứng viên Best Junior Member", "bio": "", "metrics": [] },
+  "san": { "role": "Ứng viên Best Junior Member", "bio": "", "metrics": [] },
+  "khue": { "role": "Ứng viên Best Junior Member", "bio": "", "metrics": [] },
+  "giang": { "role": "Ứng viên Best Junior Member", "bio": "", "metrics": [] },
+  "myna": { "role": "Ứng viên Best Junior Member", "bio": "", "metrics": [] }
+}

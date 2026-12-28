@@ -1,0 +1,130 @@
+[
+  {
+    "id": "member",
+    "name": "Best Member",
+    "vi": "Hội viên xuất sắc",
+    "candidates": [
+      [
+        "an",
+        "Trần Chiêu An",
+        "CA"
+      ],
+      [
+        "vkl",
+        "Vương Khánh Linh",
+        "KL"
+      ],
+      [
+        "thuong",
+        "Đặng Hồng Thương",
+        "HT"
+      ],
+      [
+        "nghi",
+        "Trần Hoàng Nghi",
+        "HN"
+      ],
+      [
+        "han",
+        "Đinh Công Hân",
+        "CH"
+      ]
+    ]
+  },
+  {
+    "id": "new",
+    "name": "Best New Member",
+    "vi": "Hội viên mới xuất sắc",
+    "candidates": [
+      [
+        "linh",
+        "Lê Võ Kiều Linh",
+        "KL"
+      ],
+      [
+        "nhan",
+        "Lâm Hữu Nhân",
+        "HN"
+      ],
+      [
+        "nhi",
+        "Mai Huỳnh Thanh Nhi",
+        "TN"
+      ],
+      [
+        "uyen",
+        "Nguyễn Phương Uyên",
+        "PU"
+      ],
+      [
+        "trang",
+        "Nguyễn Quỳnh Trang",
+        "QT"
+      ]
+    ]
+  },
+  {
+    "id": "volunteer",
+    "name": "Best Volunteer",
+    "vi": "Tình nguyện viên xuất sắc",
+    "candidates": [
+      [
+        "trung",
+        "Nguyễn Thành Trung",
+        "TT"
+      ],
+      [
+        "hieu",
+        "Nguyễn Trung Hiếu",
+        "TH"
+      ],
+      [
+        "vinh",
+        "Đào Quang Vinh",
+        "QV"
+      ],
+      [
+        "duong",
+        "Hà Khánh Dương",
+        "KD"
+      ],
+      [
+        "nguyen",
+        "Lê Thảo Nguyên",
+        "TN"
+      ]
+    ]
+  },
+  {
+    "id": "junior",
+    "name": "Best Junior Member",
+    "vi": "Thành viên Junior xuất sắc",
+    "candidates": [
+      [
+        "ngoc",
+        "Trần Như Ngọc",
+        "NN"
+      ],
+      [
+        "san",
+        "Nguyễn Cao Phước San",
+        "PS"
+      ],
+      [
+        "khue",
+        "Nguyễn Phúc Nhã Khuê",
+        "NK"
+      ],
+      [
+        "giang",
+        "Dương Nữ Ngân Giang",
+        "NG"
+      ],
+      [
+        "myna",
+        "Nguyễn My Na",
+        "MN"
+      ]
+    ]
+  }
+]
